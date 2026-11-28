@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Munawir MT</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .resume-header-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .resume-actions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .resume-viewer-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+    }
+    .resume-frame {
+      width: 100%;
+      height: 82vh;
+      min-height: 600px;
+      border: none;
+      display: block;
+      background: #0f172a;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">Munawir<span>.dev</span></a>
+      <nav class="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#projects">All Projects</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="resume.html" class="nav-resume-btn">Resume</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Resume Section -->
+  <section class="section">
+    <div class="container">
+      <div class="resume-header-bar">
+        <div>
+          <a href="index.html" class="btn btn-secondary">← Back to Home</a>
+        </div>
+        <div class="resume-actions">
+          <!-- നിങ്ങളുടെ ഫയലിന്റെ പേര് resume.pdf അല്ലെങ്കിൽ താഴെ പേര് മാറ്റുക -->
+          <a href="assets/Resume - MUHAMMED MUNAWIR MT - Modern (1).pdf" target="_blank" rel="noopener" class="btn btn-secondary">Open in New Tab</a>
+          <a href="assets/Resume - MUHAMMED MUNAWIR MT - Modern (1).pdf" download="Munawir_MT_Resume.pdf" class="btn btn-primary">Download Resume</a>
+        </div>
+      </div>
+
+      <h1 class="section-title">My Resume</h1>
+      <p class="section-subtitle">Curriculum Vitae — Munawir MT</p>
+
+      <div class="resume-viewer-card">
+        <iframe src="assets/Resume - MUHAMMED MUNAWIR MT - Modern (1).pdf" class="resume-frame" title="Munawir MT Resume"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Munawir MT. Built and hosted free with GitHub Pages.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

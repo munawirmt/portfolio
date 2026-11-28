@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certifications | Munawir MT</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    .cert-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .cert-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+    .pdf-preview-box {
+      width: 100%;
+      height: 210px;
+      background: #0f172a;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      position: relative;
+    }
+    .pdf-preview-box iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      pointer-events: none;
+    }
+    .cert-body {
+      padding: 1.25rem;
+    }
+    .cert-issuer {
+      display: inline-block;
+      font-size: 0.78rem;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      margin-bottom: 0.5rem;
+    }
+    .cert-body h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.35rem;
+    }
+    .cert-date {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .cert-actions {
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .btn-sm {
+      padding: 0.45rem 0.9rem;
+      font-size: 0.84rem;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">Munawir<span>.dev</span></a>
+      <nav class="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#projects">All Projects</a>
+        <a href="certifications.html" style="color: var(--accent); font-weight: 600;">Certifications</a>
+        <a href="resume.html" class="nav-resume-btn">Resume</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Certifications Section -->
+  <section class="section">
+    <div class="container">
+      <div style="margin-bottom: 1.5rem;">
+        <a href="index.html" class="btn btn-secondary">← Back to Home</a>
+      </div>
+      <h1 class="section-title">My Certifications</h1>
+      <p class="section-subtitle">Verified courses, credentials, and technical achievements (PDF)</p>
+
+      <div id="certificationsGrid" class="cert-grid"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Munawir MT. Built and hosted free with GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script>
+    function parseCertifications(text) {
+      const lines = text.split(/\r?\n/);
+      const certs = [];
+      let current = null;
+
+      function save() {
+        if (current && current.title) certs.push(current);
+        current = null;
+      }
+
+      for (const raw of lines) {
+        const line = raw.trim();
+        if (!line) continue;
+
+        if (line === "[CERTIFICATION]") {
+          save();
+          current = { title: "", issuer: "", date: "", pdf: "" };
+          continue;
+        }
+
+        if (line.startsWith("[") && line.endsWith("]")) {
+          save();
+          continue;
+        }
+
+        if (current) {
+          if (line.startsWith("Title:")) current.title = line.replace("Title:", "").trim();
+          else if (line.startsWith("Issuer:")) current.issuer = line.replace("Issuer:", "").trim();
+          else if (line.startsWith("Date:")) current.date = line.replace("Date:", "").trim();
+          else if (line.startsWith("PDF:")) current.pdf = line.replace("PDF:", "").trim();
+        }
+      }
+      save();
+      return certs;
+    }
+
+    async function loadCertifications() {
+      const grid = document.getElementById("certificationsGrid");
+      try {
+        // intro.txt assets ഫോൾഡറിൽ ആണെങ്കിൽ താഴെ "assets/intro.txt" എന്ന് മാറ്റുക
+        const res = await fetch("assets/intro.txt");
+        if (!res.ok) throw new Error("Failed to load intro.txt");
+        const text = await res.text();
+        const certs = parseCertifications(text);
+
+        if (certs.length === 0) {
+          grid.innerHTML = "<p>No certifications added yet in intro.txt.</p>";
+          return;
+        }
+
+        grid.innerHTML = "";
+        certs.forEach((cert) => {
+          const card = document.createElement("article");
+          card.className = "cert-card";
+          const encodedPdf = cert.pdf
+            ? cert.pdf.split("/").map(encodeURIComponent).join("/")
+            : "";
+
+          const previewHtml = encodedPdf
+            ? `<div class="pdf-preview-box">
+                 <iframe src="${encodedPdf}#toolbar=0&navpanes=0&scrollbar=0" title="${cert.title}"></iframe>
+               </div>`
+            : "";
+
+          const actionsHtml = encodedPdf
+            ? `<div class="cert-actions">
+                 <a href="${encodedPdf}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View PDF</a>
+                 <a href="${encodedPdf}" download class="btn btn-secondary btn-sm">Download</a>
+               </div>`
+            : "";
+
+          card.innerHTML = `
+            <div>
+              ${previewHtml}
+              <div class="cert-body">
+                ${cert.issuer ? `<span class="cert-issuer">${cert.issuer}</span>` : ""}
+                <h3>${cert.title}</h3>
+                ${cert.date ? `<p class="cert-date">Issued: ${cert.date}</p>` : ""}
+                ${actionsHtml}
+              </div>
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+      } catch (err) {
+        grid.innerHTML = "<p>Could not load intro.txt. Check the file path or run via Live Server.</p>";
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", loadCertifications);
+  </script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+[PROFILE]
+Name: Munawir MT
+Tagline: BCA Student | AI/ML & Web Developer | Generative AI Enthusiast
+Summary: I am a BCA student and developer from Kerala with a strong interest in Artificial Intelligence, Machine Learning, and web applications. I enjoy building practical solutions to real-world problems through machine learning models, RAG systems, and interactive web applications.
+
+[SKILLS]
+AI & Machine Learning: Machine Learning, Deep Learning, CNN, BiLSTM, RAG, NLP, Prompt Engineering, Generative AI
+Data Science & Libraries: Python, Sentence Transformers, Data Analysis & Visualization (sweetviz, lux, d-tale, pandas-profiling)
+Web & App Development: HTML, CSS, JavaScript, FastAPI, Streamlit, Render
+Tools & Platforms: Git, GitHub, VS Code, Google Colab, antigravity
+
+[CERTIFICATIONS]
+- TCS iON Career Edge – IT Primer Certification
+- Infosys Springboard – Generative AI and Prompt Engineering Certification
+
+[CONTACT]
+Email: munawirmt002@gmail.com
+WhatsApp: +919778122103
+GitHub: https://github.com/munawirmt
+LinkedIn: https://www.linkedin.com/in/muhammed-munawir-mt
+
+[FEATURED]
+Title: end-to-end-rag-app
+Category: AI/ML & NLP
+Description: A Retrieval-Augmented Generation (RAG) application that retrieves context from documents to generate grounded answers.
+Tech: Python, Jupyter Notebook, RAG, Embeddings, Vector Search
+URL: https://github.com/munawirmt/end-to-end-rag-app
+
+[FEATURED]
+Title: MUNU-NEWS-SEARCH-AGENTIC-CHATBOT
+Category: AI/ML & NLP
+Description: An agentic chatbot capable of searching and retrieving news information interactively.
+Tech: Python, Jupyter Notebook, Agentic AI, Chatbot
+URL: https://github.com/munawirmt/MUNU-NEWS-SEARCH-AGENTIC-CHATBOT
+
+[FEATURED]
+Title: Plant_Disease_App
+Category: AI/ML & NLP
+Description: An image classification application that identifies leaf diseases to help protect agricultural crops.
+Tech: Python, Jupyter Notebook, CNN, Deep Learning, Image Classification
+URL: https://github.com/munawirmt/Plant_Disease_App
+Demo: https://plantdiseaseapp-fefljywul2tbsmgjqzeua2.streamlit.app/
+
+[FEATURED]
+Title: AI-Virtual-Exam-Proctor
+Category: AI/ML & NLP
+Description: An AI-assisted virtual exam proctoring system designed to monitor exam integrity.
+Tech: Python, AI, Computer Vision / Monitoring
+URL: https://github.com/munawirmt/AI-Virtual-Exam-Proctor
+Demo: https://ai-virtual-exam-proctor-mvyvk3ydzdvjhstfnm3gyj.streamlit.app/
+
+[FEATURED]
+Title: ai-code-reviewer
+Category: Web & Tools
+Description: A web-based AI code reviewer tool designed to inspect and provide feedback on code.
+Tech: HTML, CSS, JavaScript, AI API
+URL: https://github.com/munawirmt/ai-code-reviewer
+Demo: https://ai-code-reviewer-4inzist4u4luuzt5brfoqc.streamlit.app/
+
+[FEATURED]
+Title: AI-Resume-Screener
+Category: AI/ML & NLP
+Description: An AI-powered resume screening tool designed to evaluate and match candidate resumes.
+Tech: Python, AI, NLP / Resume Screening
+URL: https://github.com/munawirmt/AI-Resume-Screener
+Demo: https://ai-resume-screener-vpp8xpffhf4m9bcanpum2m.streamlit.app/
+
+
+[FEATURED]
+Title: Escape-the-Warden-Game
+Category: Games & Python
+Description: An offline mobile strategy puzzle game featuring real-time A* pathfinding AI and procedural level generation.
+Tech: Godot Engine, GDScript, Pathfinding AI, Game Development
+URL: https://github.com/munawirmt/Escape-the-Warden-Game
+Demo: https://drive.google.com/file/d/1UudUQAWlWZsF-StoPf8KtEHiFACGClJG/view 
+
+[FEATURED]
+Title: ai-chess-gamebot
+Category: Games & Python
+Description: A Chess AI bot built using Django and pure Python.
+Tech: Python, Django, Game AI, Chess Engine
+URL: https://github.com/munawirmt/ai-chess-gamebot
+Demo: https://munawirmt.pythonanywhere.com/
+
+[FEATURED]
+Title: ethical-face-manipulation-suite
+Category: AI/ML & NLP
+Description: A suite focused on ethical face manipulation techniques and responsible media experimentation.
+Tech: Python, Computer Vision, AI
+URL: https://github.com/munawirmt/ethical-face-manipulation-suite
+Demo: https://ethical-face-manipulation-suite-xhikgsnqf4nnzbte9p9ppj.streamlit.app/
+
+[PROJECT]
+Title: Bidirectional-LSTM-RNN
+Category: AI/ML & NLP
+Description: A sequence modeling project implementing Bidirectional LSTM and Recurrent Neural Networks.
+Tech: Python, Jupyter Notebook, BiLSTM, RNN, Deep Learning
+URL: https://github.com/munawirmt/Bidirectional-LSTM-RNN
+
+[PROJECT]
+Title: FAKE-NEWS-CLASSIFIER-USING-LSTM
+Category: AI/ML & NLP
+Description: A text classification model built with LSTM to distinguish between real and fake news articles.
+Tech: Python, Jupyter Notebook, LSTM, NLP, Deep Learning
+URL: https://github.com/munawirmt/FAKE-NEWS-CLASSIFIER-USING-LSTM
+
+[PROJECT]
+Title: movie-review-classification-model-in-nlp
+Category: AI/ML & NLP
+Description: A Natural Language Processing model that classifies movie reviews into sentiment categories.
+Tech: Python, Jupyter Notebook, NLP, Text Classification
+URL: https://github.com/munawirmt/movie-review-classification-model-in-nlp
+
+[PROJECT]
+Title: word-embedding-techniques
+Category: AI/ML & NLP
+Description: An exploration and comparison of word embedding representations for text data.
+Tech: Python, Jupyter Notebook, Word Embeddings, NLP
+URL: https://github.com/munawirmt/word-embedding-techniques
+
+[PROJECT]
+Title: NLP
+Category: AI/ML & NLP
+Description: A collection of Natural Language Processing experiments, techniques, and text processing workflows.
+Tech: Python, Jupyter Notebook, NLP
+URL: https://github.com/munawirmt/NLP
+
+[PROJECT]
+Title: langchain-projects
+Category: AI/ML & NLP
+Description: A set of LLM applications and workflows built using the LangChain framework.
+Tech: Python, Jupyter Notebook, LangChain, LLM
+URL: https://github.com/munawirmt/langchain-projects
+
+[PROJECT]
+Title: CNN-MODEL-INTEL--IMAGE-CLASSIFICATION
+Category: AI/ML & NLP
+Description: An image classification model built using Convolutional Neural Networks on the Intel image dataset.
+Tech: Python, Jupyter Notebook, CNN, Image Classification, Deep Learning
+URL: https://github.com/munawirmt/CNN-MODEL-INTEL--IMAGE-CLASSIFICATION
+
+[PROJECT]
+Title: Predictive_Maintenance_IoT_with_lstm_rnn
+Category: AI/ML & NLP
+Description: A predictive maintenance system using LSTM and RNN architectures on IoT sensor data.
+Tech: Python, LSTM, RNN, IoT, Predictive Maintenance
+URL: https://github.com/munawirmt/Predictive_Maintenance_IoT_with_lstm_rnn
+Demo: https://predictivemaintenanceiotwithlstmrnn-hdayzufzmhmlgwjw4uacr8.streamlit.app/
+
+[PROJECT]
+Title: ANN-PREDICTION-MODEL
+Category: AI/ML & NLP
+Description: An end-to-end customer churn prediction model built using an Artificial Neural Network.
+Tech: Python, Jupyter Notebook, ANN, TensorFlow, Keras, Deep Learning
+URL: https://github.com/munawirmt/ANN-PREDICTION-MODEL
+Demo: https://img.shields.io/badge/Framework-TensorFlow%20%7C%20Keras-orange
+
+[PROJECT]
+Title: Rainfall-weather-prediction-model
+Category: AI/ML & NLP
+Description: A weather and rainfall prediction model built to forecast precipitation patterns.
+Tech: Python, Jupyter Notebook, Machine Learning, Weather Forecasting
+URL: https://github.com/munawirmt/Rainfall-weather-prediction-model
+
+[PROJECT]
+Title: EDA-Timeseries-models-in-ML
+Category: AI/ML & NLP
+Description: Exploratory Data Analysis (EDA) and time-series forecasting models in machine learning.
+Tech: Python, Jupyter Notebook, EDA, Time-Series, Machine Learning
+URL: https://github.com/munawirmt/EDA-Timeseries-models-in-ML
+
+[PROJECT]
+Title: ML-prediction-models
+Category: AI/ML & NLP
+Description: A collection of machine learning predictive models across tabular datasets.
+Tech: Python, Jupyter Notebook, Machine Learning
+URL: https://github.com/munawirmt/ML-prediction-models
+
+[PROJECT]
+Title: DistilBERT-Sentiment-Analysis-HuggingFace
+Category: AI/ML & NLP
+Description: A sentiment analysis model fine-tuned or implemented using DistilBERT from Hugging Face.
+Tech: Python, Jupyter Notebook, DistilBERT, Hugging Face, NLP
+URL: https://github.com/munawirmt/DistilBERT-Sentiment-Analysis-HuggingFace
+
+[PROJECT]
+Title: English_to_Malayalam_Translation_Seq2Seq
+Category: AI/ML & NLP
+Description: A Sequence-to-Sequence (Seq2Seq) neural translation model translating text from English to Malayalam.
+Tech: Python, Jupyter Notebook, Seq2Seq, Deep Learning, Machine Translation
+URL: https://github.com/munawirmt/English_to_Malayalam_Translation_Seq2Seq
+
+[PROJECT]
+Title: SMS-SPAM-CLASSIFICATION-MODEL
+Category: AI/ML & NLP
+Description: A text classification model built to detect and filter spam SMS messages.
+Tech: Python, Jupyter Notebook, NLP, Spam Classification, Machine Learning
+URL: https://github.com/munawirmt/SMS-SPAM-CLASSIFICATION-MODEL
+
+[PROJECT]
+Title: AI-Resume-Screener
+Category: AI/ML & NLP
+Description: An AI-powered resume screening tool designed to evaluate and match candidate resumes.
+Tech: Python, AI, NLP / Resume Screening
+URL: https://github.com/munawirmt/AI-Resume-Screener
+Demo: https://ai-resume-screener-vpp8xpffhf4m9bcanpum2m.streamlit.app/
+
+[PROJECT]
+Title: california-house-pricing-model
+Category: AI/ML & NLP
+Description: A regression model predicting California housing prices based on property and location features.
+Tech: Python, Jupyter Notebook, Machine Learning, Regression
+URL: https://github.com/munawirmt/california-house-pricing-model
+Demo: https://california-house-pricing-api-model.onrender.com
+
+[PROJECT]
+Title: diabetes-prediction-regression
+Category: AI/ML & NLP
+Description: A diabetes prediction project using Linear, Ridge, and Lasso regression models.
+Tech: Python, Jupyter Notebook, Linear Regression, Ridge, Lasso, Machine Learning
+URL: https://github.com/munawirmt/diabetes-prediction-regression
+
+[PROJECT]
+Title: logistic-regression-ml-model
+Category: AI/ML & NLP
+Description: A binary classification model implemented using Logistic Regression in machine learning.
+Tech: Python, Jupyter Notebook, Logistic Regression, Machine Learning
+URL: https://github.com/munawirmt/logistic-regression-ml-model
+
+[PROJECT]
+Title: ethical-face-manipulation-suite
+Category: AI/ML & NLP
+Description: A suite focused on ethical face manipulation techniques and responsible media experimentation.
+Tech: Python, Computer Vision, AI
+URL: https://github.com/munawirmt/ethical-face-manipulation-suite
+Demo: https://ethical-face-manipulation-suite-xhikgsnqf4nnzbte9p9ppj.streamlit.app/
+
+[PROJECT]
+Title: MLproject
+Category: AI/ML & NLP
+Description: A machine learning project exploring data workflows and predictive modeling.
+Tech: Python, Jupyter Notebook, Machine Learning
+URL: https://github.com/munawirmt/MLproject
+
+[PROJECT]
+Title: Movie-Time-App
+Category: Web & Tools
+Description: A movie-focused application built in Python for browsing or managing movie information.
+Tech: Python, Application Development
+URL: https://github.com/munawirmt/Movie-Time-App
+Demo: https://movie-time-app-amdntwew2xihu7sappkjfqi.streamlit.app/
+
+[PROJECT]
+Title: hangman-game-heuristic-ai-engine
+Category: Games & Python
+Description: A Hangman game powered by a heuristic AI engine to make intelligent guesses.
+Tech: Python, Heuristic AI, Game Development
+URL: https://github.com/munawirmt/hangman-game-heuristic-ai-engine
+
+
+[CERTIFICATION]
+Title: TCS iON Career Edge – YUVA AI FOR ALL
+Issuer: TCS iON
+Date: 2026
+PDF: assets/certifications/Muhammed_MT_21774.pdf
+
+[CERTIFICATION]
+Title: TCS iON Career Edge – Interview and Job Readiness
+Issuer: TCS iON
+Date: 2026
+PDF: assets/certifications/Muhammed_MT_31821.pdf
+
+[CERTIFICATION]
+Title: TCS iON Career Edge – IT Primer
+Issuer: TCS iON
+Date: 2026
+PDF: assets/certifications/Muhammed_MT_31823.pdf
+
+[CERTIFICATION]
+Title: British Airways Data Science Job Simulation
+Issuer: British Airways / Forage
+Date: 2026
+PDF: assets/certifications/britishdata.pdf
+
+[CERTIFICATION]
+Title: Commonwealth Bank Software Engineering Job Simulation
+Issuer: Commonwealth Bank / Forage
+Date: 2026
+PDF: assets/certifications/commenwealthbanksoftengineer.pdf
+
+[CERTIFICATION]
+Title: Datacom Job Simulation
+Issuer: Datacom / Forage
+Date: 2026
+PDF: assets/certifications/datacom.pdf
+
+[CERTIFICATION]
+Title: Johnson & Johnson Job Simulation
+Issuer: Johnson & Johnson / Forage
+Date: 2026
+PDF: assets/certifications/johnson&johnson.pdf
+
+[CERTIFICATION]
+Title: TCS iON Career Edge - Young Professional
+Issuer: TCS iON
+Date: 2026
+PDF: assets/certifications/muhammed_mt_5142492.pdf
+
+[CERTIFICATION]
+Title: Tata Data Visualization / Analytics Report
+Issuer: Tata
+Date: 2026
+PDF: assets/certifications/munawir tata report.pdf
+
+[STAT]
+Number: 30+
+Label: GitHub Projects
+
+[STAT]
+Number: 9+
+Label: Industry Certifications
+
+[STAT]
+Number: AI/ML & RAG
+Label: Core Specialization
+
+[STAT]
+Number: Editorial Board
+Label: AI Magazine

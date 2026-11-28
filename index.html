@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Munawir MT — BCA Student, AI/ML & Web Developer from Kerala." />
+  <title>Munawir MT | AI/ML & Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/1000399269.png" />
+
+  <!-- Social Sharing / Open Graph Tags (WhatsApp, LinkedIn, etc.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Munawir MT | BCA Student, AI/ML & Web Developer" />
+  <meta property="og:description" content="Explore machine learning models, RAG systems, NLP workflows, games, and web projects by Munawir MT from Kerala." />
+  <meta property="og:image" content="assets/1000399269.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Munawir MT | AI/ML & Web Developer" />
+  <meta name="twitter:description" content="Practical AI/ML, RAG, and Web projects portfolio." />
+  <meta name="twitter:image" content="assets/1000399269.png" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#hero" class="logo">Munawir<span>.dev</span></a>
+      <nav id="navMenu" class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#featured">Featured</a>
+        <a href="#projects">All Projects</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="resume.html" class="nav-resume-btn">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="menuToggle" class="menu-btn" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="badge">Available for Internships & Collabs</p>
+        <h1>Hi, I'm <span>Munawir MT</span></h1>
+        <div class="role-pills">
+          <span class="role-pill">BCA Student</span>
+          <span class="role-pill">AI/ML & Web Developer</span>
+          <span class="role-pill">Generative AI Enthusiast</span>
+        </div>
+        <p class="hero-desc">
+          Building practical machine learning models, RAG pipelines, NLP systems, and interactive web applications from Kerala.
+        </p>
+        <div class="hero-actions">
+          <a href="#featured" class="btn btn-primary">Explore Projects</a>
+          <a href="https://github.com/munawirmt" target="_blank" rel="noopener" class="btn btn-secondary">GitHub Profile</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/1000399269.png" alt="Munawir MT profile photo" class="profile-img" />
+      </div>
+    </div>
+  </section>
+ 
+  <!-- Quick Stats / Highlights Bar -->
+  <section class="stats-section" aria-label="Quick Highlights">
+    <div class="container">
+      <div id="quickStatsGrid" class="stats-grid"></div>
+    </div>
+  </section>
+  
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Background, focus areas, and highlights</p>
+
+      <div class="about-showcase-card">
+        <div class="about-quote-bar"></div>
+        <div class="about-content">
+          <span class="about-eyebrow">Profile Summary</span>
+          <p class="about-lead">
+            I am a BCA student and developer from Kerala with a strong interest in Artificial Intelligence, Machine Learning, and web applications. I enjoy building practical solutions to real-world problems through machine learning models, RAG systems, and interactive web applications.
+          </p>
+
+          <div class="highlights">
+            <div class="highlight-item">
+              <strong>TCS iON Career Edge</strong>
+              <span>IT Primer Certification</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Infosys Springboard</strong>
+              <span>Generative AI & Prompt Engineering</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Editorial Board</strong>
+              <span>AI Magazine</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Skills & Tech Stack</h2>
+      <p class="section-subtitle">Tools and frameworks I work with</p>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>AI & Machine Learning</h3>
+          <p>Machine Learning, Deep Learning, CNN, BiLSTM, RAG, NLP, Generative AI, Prompt Engineering</p>
+        </div>
+        <div class="skill-card">
+          <h3>Data & Python</h3>
+          <p>Python, Sentence Transformers, Data Analysis & Visualization (sweetviz, lux, d-tale, pandas-profiling)</p>
+        </div>
+        <div class="skill-card">
+          <h3>Web & App Dev</h3>
+          <p>HTML, CSS, JavaScript, FastAPI, Streamlit</p>
+        </div>
+        <div class="skill-card">
+          <h3>Tools & Platforms</h3>
+          <p>Git, GitHub, VS Code, Google Colab</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section id="featured" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">Key projects highlighting AI, RAG, Web, and Game AI</p>
+      <div id="featuredGrid" class="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- All Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">All Projects</h2>
+      <p class="section-subtitle">Explore my complete collection of repositories across AI, Web, and Python</p>
+
+      <!-- ഇവിടെയാണ് ചേർക്കേണ്ടത് (പഴയ filter-buttons ഒഴിവാക്കി ഇത് വെക്കുക) -->
+      <div class="projects-toolbar">
+        <div class="filter-buttons">
+          <button type="button" class="filter-btn active" data-category="all">All</button>
+          <button type="button" class="filter-btn" data-category="AI/ML & NLP">AI/ML & NLP</button>
+          <button type="button" class="filter-btn" data-category="Web & Tools">Web & Tools</button>
+          <button type="button" class="filter-btn" data-category="Games & Python">Games & Python</button>
+        </div>
+
+        <div class="search-box-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            id="projectSearchInput"
+            class="project-search-input"
+            placeholder="Search projects by name, skill, or tool..."
+            aria-label="Search projects"
+          />
+        </div>
+      </div>
+
+      <div id="allProjectsGrid" class="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container contact-box">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-subtitle">Open to internships, AI/ML collaborations, and developer opportunities</p>
+      <p class="email-display">
+        Email: <span id="emailText">munawirmt002@gmail.com</span> &nbsp;|&nbsp;
+        WhatsApp: <span>+91 97781 22103</span>
+      </p>
+      <div class="contact-links">
+        <a
+          href="https://wa.me/919778122103?text=Hi%20Munawir%2C%20I%20saw%20your%20portfolio%20website!"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-whatsapp"
+        >
+          WhatsApp
+        </a>
+        <a href="mailto:munawirmt002@gmail.com?subject=Portfolio%20Inquiry" class="btn btn-primary">Send Mail</a>
+        <button type="button" id="copyEmailBtn" class="btn btn-secondary">Copy Email</button>
+        <a href="https://github.com/munawirmt" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+        <a href="https://www.linkedin.com/in/muhammed-munawir-mt" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+      </div>
+      <p id="copyStatus" class="copy-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Munawir MT. Built and hosted free with GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
