@@ -289,6 +289,12 @@ Date: 2026
 PDF: assets/certifications/commenwealthbanksoftengineer.pdf
 
 [CERTIFICATION]
+Title: Introduction to Cloud Computing
+Issuer: Coursera
+Date: 2026
+Image: assets/certifications/1000419293.png
+
+[CERTIFICATION]
 Title: Datacom Job Simulation
 Issuer: Datacom / Forage
 Date: 2026
@@ -311,6 +317,216 @@ Title: Tata Data Visualization / Analytics Report
 Issuer: Tata
 Date: 2026
 PDF: assets/certifications/munawir tata report.pdf
+
+[CERTIFICATION]
+Title: Building AI Agents and Agentic workflows Specialization
+Issuer: Coursera
+Date: 2026
+Image: assets/certifications/1000419294.png
+
+[CERTIFICATION]
+Title: Introduction to Python
+Issuer: Infosys
+Date: 2026
+PDF: assets/certifications/9fb9cd7d-5a10-4f8e-8117-8aeed3c9a09b.pdf
+
+[CERTIFICATION]
+Title: Python for Data Science
+Issuer: Infosys
+Date: 2026
+PDF: assets/certifications/215d76a9-cb7e-4772-a60d-676c66aa6908.pdf
+
+[CERTIFICATION]
+Title: Prompt Engineering
+Issuer: Infosys
+Date: 2026
+PDF: assets/certifications/4da4df55-6778-43d0-bfab-817ba0823a05.pdf
+
+[CERTIFICATION]
+Title: Basics of Python
+Issuer: Infosys
+Date: 2026
+PDF: assets/certifications/46661c2d-62ca-467e-8569-7ce1d148916f.pdf
+
+[CERTIFICATION]
+Title: Generative AI Landscape
+Issuer: Infosys
+Date: 2026
+PDF: assets/certifications/f1919613-a3bf-4916-89bc-f0eeb4afdd39.pdf
+
+[CERTIFICATION]
+Title: 1 Million Prompters
+Issuer: Sheikh Hamdan, Crown Prince of Dubai
+Date: 2026
+PDF: assets/certifications/muhammed-munawir-mt-certificate.pdf
+
+[CERTIFICATION]
+Title: Internship Common Aptitude Test
+Issuer: ICAT
+Date: 2026
+PDF: assets/certifications/MUHAMMED MUNAWIR MT - Participation Certificate.pdf
+
+[CERTIFICATION]
+Title: Weather App Development Using Python
+Issuer: SkillEcted
+Date: 2026
+Image: assets/certifications/1000419298.png
+
+[CERTIFICATION]
+Title: Data Science Roadmap: Master The Tools & Skills to Succeed
+Issuer: SkillEcted
+Date: 2026
+Image: assets/certifications/1000419297.png
+
+[CERTIFICATION]
+Title: AI Fluency for Educators
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Ai fluency for educators .pdf
+
+[CERTIFICATION]
+Title: Introduction to Sub Agents
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Introduction to subagents.pdf
+
+[CERTIFICATION]
+Title: Claude with Amazon Bedrock
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Claude with amazon bedrock.pdf
+
+[CERTIFICATION]
+Title: Introduction to Agent Skills
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Introduction to agent skills.pdf
+
+[CERTIFICATION]
+Title: AI Fluency for Students
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Ai fluency for students .pdf
+
+[CERTIFICATION]
+Title: Claude Platform
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Claude platform .pdf
+
+[CERTIFICATION]
+Title: AI Fluency for Non-profits
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Ai fluency for nonprofits.pdf
+
+[CERTIFICATION]
+Title: Claude Code 101
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Claude code 101.pdf
+
+[CERTIFICATION]
+Title: Claude code with Anthropic API 
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Claude with anthropic api.pdf
+
+[CERTIFICATION]
+Title: Claude with Google Vertex AI
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Claude with google vertex ai.pdf
+
+[CERTIFICATION]
+Title: Introduction to Model Context Protocol
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Introduction to MCP.pdf
+
+[CERTIFICATION]
+Title: Claude 101
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Claude 101.pdf
+
+[CERTIFICATION]
+Title: AI Fluency for K-12 Educators
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Ai fluency for k-12 educators.pdf
+
+[CERTIFICATION]
+Title: Claude Cowork in Action
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Claude cowork in action .pdf
+
+[CERTIFICATION]
+Title: Introduction to Claude Cowork
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Introduction to Claude cowork.pdf
+
+[CERTIFICATION]
+Title: AI Fluency for Builders
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Ai fluency for builders .pdf
+
+[CERTIFICATION]
+Title: MCP Advanced Topics
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/MCP advanced topics.pdf
+
+[CERTIFICATION]
+Title: AI Fluency: Capabilities & Limitations
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Ai fluency capabilities and limitations .pdf
+
+[CERTIFICATION]
+Title: Teaching AI Fluency Framework
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Teaching ai fluency framework .pdf
+
+[CERTIFICATION]
+Title: AI Fluency for Small Businesses
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Ai fluency for small businesses.pdf
+
+[CERTIFICATION]
+Title: AI Fluency: Framework & Foundation
+Issuer: Anthropic
+Date: 2026
+PDF: assets/certifications/Ai fluency framework and foundation .pdf
+
+[CERTIFICATION]
+Title: Typing English
+Issuer: Ratatype
+Date: 2024
+PDF: assets/certifications/ratatype.pdf
+
+[CERTIFICATION]
+Title: AI for All 
+Issuer: Intel with Digital India
+Date: 2026
+Image: assets/certifications/1000419295.png
+
+[CERTIFICATION]
+Title: AI for All
+Issuer: Intel
+Date: 2025
+Image: assets/certifications/1000419296.png
+
+[CERTIFICATION]
+Title: My Bharath
+Issuer: Ministry of Youth Affairs & Sports
+Date: 2024
+Image: assets/certifications/1000419300.png
 
 [STAT]
 Number: 30+

@@ -111,6 +111,11 @@
   </footer>
 
   <script>
+    function encodeAssetPath(filePath) {
+      if (!filePath) return "";
+      return filePath.split("/").map(encodeURIComponent).join("/");
+    }
+
     function parseCertifications(text) {
       const lines = text.split(/\r?\n/);
       const certs = [];
@@ -127,7 +132,7 @@
 
         if (line === "[CERTIFICATION]") {
           save();
-          current = { title: "", issuer: "", date: "", pdf: "" };
+          current = { title: "", issuer: "", date: "", pdf: "", image: "" };
           continue;
         }
 
@@ -141,6 +146,7 @@
           else if (line.startsWith("Issuer:")) current.issuer = line.replace("Issuer:", "").trim();
           else if (line.startsWith("Date:")) current.date = line.replace("Date:", "").trim();
           else if (line.startsWith("PDF:")) current.pdf = line.replace("PDF:", "").trim();
+          else if (line.startsWith("Image:")) current.image = line.replace("Image:", "").trim();
         }
       }
       save();
@@ -150,7 +156,6 @@
     async function loadCertifications() {
       const grid = document.getElementById("certificationsGrid");
       try {
-        // intro.txt assets ഫോൾഡറിൽ ആണെങ്കിൽ താഴെ "assets/intro.txt" എന്ന് മാറ്റുക
         const res = await fetch("assets/intro.txt");
         if (!res.ok) throw new Error("Failed to load intro.txt");
         const text = await res.text();
@@ -165,20 +170,32 @@
         certs.forEach((cert) => {
           const card = document.createElement("article");
           card.className = "cert-card";
-          const encodedPdf = cert.pdf
-            ? cert.pdf.split("/").map(encodeURIComponent).join("/")
-            : "";
 
-          const previewHtml = encodedPdf
-            ? `<div class="pdf-preview-box">
-                 <iframe src="${encodedPdf}#toolbar=0&navpanes=0&scrollbar=0" title="${cert.title}"></iframe>
-               </div>`
-            : "";
+          const encodedImage = encodeAssetPath(cert.image);
+          const encodedPdf = encodeAssetPath(cert.pdf);
+          const fileUrl = encodedImage || encodedPdf;
+          const isImage = Boolean(encodedImage);
 
-          const actionsHtml = encodedPdf
+          let previewHtml = "";
+          if (isImage) {
+            previewHtml = `
+              <div class="pdf-preview-box">
+                <img src="${encodedImage}" alt="${cert.title}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+              </div>
+            `;
+          } else if (encodedPdf) {
+            previewHtml = `
+              <div class="pdf-preview-box">
+                <iframe src="${encodedPdf}#toolbar=0&navpanes=0&scrollbar=0" title="${cert.title}"></iframe>
+              </div>
+            `;
+          }
+
+          const viewLabel = isImage ? "View Image" : "View PDF";
+          const actionsHtml = fileUrl
             ? `<div class="cert-actions">
-                 <a href="${encodedPdf}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View PDF</a>
-                 <a href="${encodedPdf}" download class="btn btn-secondary btn-sm">Download</a>
+                 <a href="${fileUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">${viewLabel}</a>
+                 <a href="${fileUrl}" download class="btn btn-secondary btn-sm">Download</a>
                </div>`
             : "";
 
