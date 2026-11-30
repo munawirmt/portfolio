@@ -20,6 +20,14 @@ GitHub: https://github.com/munawirmt
 LinkedIn: https://www.linkedin.com/in/muhammed-munawir-mt
 
 [FEATURED]
+Title: Enterprise Knowledge Assistant (RAG Chatbot)
+Category: Generative AI & NLP
+Description: An enterprise-grade multi-format RAG assistant with Role-Based Access Control (RBAC) and conversational memory that securely queries internal company documents while preventing hallucinations.
+Tech: Python, LangChain, Gemini API, ChromaDB, Streamlit, Docker
+URL: https://github.com/munawirmt/enterprise-rag-assistant
+Demo: https://enterprise-rag-assistant-ye7u6dntowxnsx2vc3ptrc.streamlit.app/
+
+[FEATURED]
 Title: end-to-end-rag-app
 Category: AI/ML & NLP
 Description: A Retrieval-Augmented Generation (RAG) application that retrieves context from documents to generate grounded answers.
