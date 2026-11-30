@@ -90,6 +90,22 @@ Tech: Python, Computer Vision, AI
 URL: https://github.com/munawirmt/ethical-face-manipulation-suite
 Demo: https://ethical-face-manipulation-suite-xhikgsnqf4nnzbte9p9ppj.streamlit.app/
 
+[FEATURED]
+Title: Malabar Spice Hub Restaurant 
+Category: NLP & GenAI (SFT)
+Description: Fine-Tuned Small Language Model (Llama-3.2-1B) for a Kochi-based restaurant speaking Manglish.
+Tech: Python, Huggingface, PEFT & LoRA, Model Quantization (4-bit GGUF)
+URL: https://github.com/munawirmt/Malabar-Spice-Hub-Manglish-AI
+Demo: https://munawirmt-malabar-restaurant-ai.hf.space
+
+[FEATURED]
+Title: DocuMind Studio 
+Category: WEB APP
+Description: An AI-powered web application that lets users upload documents and get instant answers through an interactive Q&A chatbot interface.
+Tech: Python, HTML, CSS, JS
+URL: https://github.com/munawirmt/documind-studio
+Demo: https://munawirmt.github.io/documind-studio/
+
 [PROJECT]
 Title: Bidirectional-LSTM-RNN
 Category: AI/ML & NLP
