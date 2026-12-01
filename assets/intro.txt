@@ -28,6 +28,22 @@ URL: https://github.com/munawirmt/enterprise-rag-assistant
 Demo: https://enterprise-rag-assistant-ye7u6dntowxnsx2vc3ptrc.streamlit.app/
 
 [FEATURED]
+Title: AI IT Helpdesk Assistant
+Category: Agentic AI & Automation
+Description: A smart IT support agent built with LangGraph that automatically checks employee system issues in an SQL database, fixes VPN/account locks, creates hardware tickets, and routes major requests for manager approval.
+Tech: Python, LangGraph, Gemini API, Tool Calling, SQLite, Streamlit
+URL: https://github.com/munawirmt/ai-it-helpdesk-assistant
+Demo: https://ai-it-appdesk-assistant-qcitbrzhmejncosipqj4dh.streamlit.app/
+
+[FEATURED]
+Title: Enterprise Customer Churn & Retention Platform
+Category: Predictive ML, SQL & Explainable AI
+Description: An end-to-end customer retention platform integrated with an SQL database that predicts churn risk using XGBoost and SMOTE, explains risk factors via SHAP, simulates strategies via a What-If simulator, and generates personalized retention offers using Gemini AI.
+Tech: Python, SQLite, XGBoost, SMOTE, SHAP, Gemini API, Streamlit
+URL: https://github.com/munawirmt/customer-churn-retention-platform
+Demo: https://customer-churn-retention-platform-bbq7jruvcifsytm9t9st2i.streamlit.app/
+
+[FEATURED]
 Title: end-to-end-rag-app
 Category: AI/ML & NLP
 Description: A Retrieval-Augmented Generation (RAG) application that retrieves context from documents to generate grounded answers.
