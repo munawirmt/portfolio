@@ -51,6 +51,13 @@ Tech: Python, Jupyter Notebook, RAG, Embeddings, Vector Search
 URL: https://github.com/munawirmt/end-to-end-rag-app
 
 [FEATURED]
+Title: ML-Triage-Evaluation
+Category: AI/ML & NLP
+Description: A grounded ticket and document triage API using TF-IDF cosine similarity and FastAPI to prevent hallucinations, backed by an offline evaluation runner and automated pytest suite.
+Tech: Python, FastAPI, scikit-learn, TF-IDF, pytest, ML Evaluation
+URL: https://github.com/munawirmt/ML-Triage-Eval
+
+[FEATURED]
 Title: MUNU-NEWS-SEARCH-AGENTIC-CHATBOT
 Category: AI/ML & NLP
 Description: An agentic chatbot capable of searching and retrieving news information interactively.
