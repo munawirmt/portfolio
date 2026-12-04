@@ -138,6 +138,42 @@ URL: https://github.com/munawirmt/documind-studio
 Demo: https://munawirmt.github.io/documind-studio/
 
 [PROJECT]
+Title: ML Evaluation Suite UI
+Category: AI/ML & NLP
+Description: A unified, interactive Streamlit workbench combining four modular AI/ML evaluation and observability engines (Hallucination Auditing, Drift Monitoring, AIOps Log Triage, and Resume-JD Evidence Matching) into one light-themed test bench.
+Tech: Python, Streamlit, scikit-learn, pandas, scipy, AI/ML Evaluation
+URL: https://github.com/munawirmt/ML-Eval-Suite-UI/tree/main
+Demo: https://ml-eval-suite-ui-c56jqkzfm8tyqdq27hngul.streamlit.app/
+
+[PROJECT]
+Title: LLM Hallucination Auditor
+Category: AI/ML & NLP
+Description: A grounded LLM response auditor using numeric fact-checking, TF-IDF cosine similarity, and FastAPI to flag hallucinations, backed by an evaluation runner and pytest suite.
+Tech: Python, FastAPI, scikit-learn, TF-IDF, pytest, LLM Evaluation
+URL: https://github.com/munawirmt/llm-hallucination-auditor
+
+[PROJECT]
+Title: ML Drift Monitor
+Category: AI/ML & NLP
+Description: An ML observability API built with Python, pandas, scipy (KS-test), and FastAPI to detect incoming data quality issues and statistical feature drift against baseline distributions.
+Tech: Python, FastAPI, pandas, scipy, pytest, ML Observability
+URL: https://github.com/munawirmt/ML-Drift-Monitor
+
+[PROJECT]
+Title: AIOps Log Triage
+Category: AI/ML & NLP
+Description: An AIOps log anomaly and incident triage API using TF-IDF similarity and FastAPI to match server errors against known runbooks while safely escalating unknown anomalies.
+Tech: Python, FastAPI, scikit-learn, TF-IDF, pytest, AIOps
+URL: https://github.com/munawirmt/AIOps-Log-Triage-Engine
+
+[PROJECT]
+Title: Resume JD Matcher
+Category: AI/ML & NLP
+Description: An evidence-backed Resume-to-JD skill gap matcher using sentence-level TF-IDF similarity and FastAPI that extracts exact supporting sentences and flags unsupported requirements.
+Tech: Python, FastAPI, scikit-learn, TF-IDF, pytest, NLP
+URL: https://github.com/munawirmt/Resume-JD-Matcher
+
+[PROJECT]
 Title: Bidirectional-LSTM-RNN
 Category: AI/ML & NLP
 Description: A sequence modeling project implementing Bidirectional LSTM and Recurrent Neural Networks.
